@@ -39,13 +39,14 @@ nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:10px}nav a{font-weight:7
 #era{margin:14px 0 8px}#ev{list-style:none;margin:18px 0 0;padding:0}
 #ev li{display:grid;grid-template-columns:9.5em minmax(0,1fr) 15em;gap:4px 22px;padding:15px 0;border-top:1px solid var(--line)}
 #ev .y{font-weight:700;font-size:17px;display:flex;align-items:baseline}#ev .jp{font-size:14.5px;color:var(--mut)}#ev .jp b{color:var(--ink)}
+#ev a.src,dd .src,#sheet .src{font-size:13px;color:var(--mut);display:inline-block}
 @media(max-width:700px){#ev li{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="time"><div class="in"><h2>始まりから降伏まで、約3700年</h2>
 <p class="lead">帯の長さは実際の年数に比例します。「黄金時代」の古典期は、全体の2割に満たない650年間です。時代を選ぶと下の年表が絞り込まれます。</p>
 <div class="rib" id="rib" aria-hidden="true"></div><div class="ax" id="ax" aria-hidden="true"></div>
 <div class="chips" id="era"></div>
-<p class="note"><span class="sup" style="margin:0">補足</span> は参考記事に載っていない出来事を、別の資料から加えたものです。</p>
+<p class="note"><span class="sup" style="margin:0">補足</span> は参考記事に載っていない出来事を、別の資料から加えたものです。日本史の欄で出典のない行は、参考記事の対比によります。</p>
 <ol id="ev"></ol></div></section>
 
 <style>
@@ -108,9 +109,10 @@ table{border-collapse:collapse;width:100%}th,td{text-align:start;vertical-align:
 <section class="band" id="chk" style="background:var(--tint)"><div class="in"><h2>参考記事を読むときの注意</h2>
 <ul><li><b>4冊目の絵文書は、いまは本物とされています。</b>記事は真正性に議論があるとしますが、メキシコ国立人類学歴史学研究所が2018年に真作と発表し、1021〜1154年の作と年代づけました。</li>
 <li><b>後古典期の終わりは1546年でも、征服の完了は1697年です。</b>約150年の差は、最後まで残った都市国家ノジペテンの分です。このページでは1517年以降を「征服期」として分けました。</li>
+<li><b>チチェン・イッツァの最盛期には別の年代もあります。</b>記事は900〜1200年ごろ、ペン博物館は850〜1100年ごろとしています。このページは記事に合わせました。</li>
 <li><b>ティカルの人口は幅のある推定です。</b>記事の中でも「数万人」と「数万人から十数万人」の両方が使われています。</li>
 <li><b>「チナンパ」はアステカの農法として有名な呼び名です。</b>マヤのものは「盛り土畑」と呼ばれることも多く、湿地に土を盛る点が共通します。</li></ul>
-<p class="note" style="margin-top:24px">主な参考：<a href="https://manareki.com/maya-bunmei">まなれき「マヤ文明」</a>。補足の出典：<a href="https://www.penn.museum/sites/expedition/?p=13991">ペン博物館</a>（エル・ミラドール、562年・695年の戦い）、<a href="https://en.wikipedia.com/wiki/Mayan_history">Wikipedia</a>（378年）、<a href="https://www.metmuseum.org/toah/ht/06/caa">メトロポリタン美術館</a>（738年）、<a href="https://softschools.com/timelines/mayan_timeline/147/">SoftSchools</a>（1441年）、<a href="https://www.frontiersin.org/articles/10.3389/fhumd.2025.1577960/full">Frontiers</a>（黒曜石）、<a href="https://www.cbc.ca/news/technology/mexico-maya-modex-1.4806032">CBC</a>（絵文書）。挿絵は遺跡をもとに簡略化したものです。</p></div></section>
+<p class="note" style="margin-top:24px">主な参考：<a href="https://manareki.com/maya-bunmei">まなれき「マヤ文明」</a>。補足と日本史の出典は、それぞれの項目に付けました。挿絵は遺跡をもとに簡略化したものです。</p></div></section>
 
 <script>
 {
@@ -126,16 +128,16 @@ const F=[
 ['milpa','三姉妹農業','トウモロコシ・豆・カボチャを一緒に育て、土地の力を保つ農法。','all','wide','geo','life','maize,people'],
 ['raised','盛り土の畑','浅い湿地に土を盛り上げて畑にした。記事ではチナンパとして紹介。','all','south','geo','sci','terrace,env'],
 ['terrace','段々畑','斜面を階段状にならし、平地の少ない土地でも耕作した。','all','high','geo','sci','raised'],
-['obsidian','黒曜石の道','刃物になる黒曜石の主な産地はグアテマラ高地。低地の都市で広く出土し、遠距離の交易があったことを示す。','all','high','geo','sci','tools,tikal',1],
+['obsidian','黒曜石の道','刃物になる黒曜石の主な産地はグアテマラ高地。低地の都市でも広く見つかり、遠くまで運ばれていた。流通の仕組みには不明な点が多い。','all','high','geo','sci','tools,tikal','front'],
 ['states','都市国家の分立','全体を束ねる王国は生まれなかった。「マヤ帝国」という呼び方は正確ではない。','cla','wide','city','text','ahau,rivalry,nojpeten'],
 ['ahau','王（アハウ）','神と人をつなぐ仲介者として、神聖な権威で都市を治めた。','cla','wide','city','text','pakal,sacrifice,other'],
-['mirador','エル・ミラドール','グアテマラ北部にあった、古典期より前の巨大都市。前400〜後200年ごろに栄え、マヤ最大級の神殿が築かれた。','pre','south','city','site','tikal',1],
+['mirador','エル・ミラドール','グアテマラ北部にあった、古典期より前の巨大都市。前500年ごろまでに力をつけ、後250年ごろまでに衰えた。マヤ最大級の神殿が築かれた。','pre','south','city','site','tikal','penn'],
 ['tikal','ティカル','古典期の南部低地で最大規模の都市。人口は数万人から十数万人と推定される。世界遺産。','cla','south','city','site','rivalry,temples,teoti'],
-['teoti','テオティワカンの介入','378年、メキシコ中央部の大都市テオティワカンがティカルに介入し、新しい王朝を立てた。','cla','south','city','text','tikal',1],
+['teoti','テオティワカンの介入','378年、メキシコ中央部の大都市テオティワカンがティカルに介入して王を退け、翌年に新しい王を立てた。','cla','south','city','text','tikal','wiki'],
 ['rivalry','ティカル対カラクムル','7〜8世紀に周辺都市を巻き込んで争った二大勢力。この消耗が崩壊の一因になったとみる研究者もいる。','cla','south','city','text','tikal,war'],
 ['pakal','ハナブ・パカル王','12歳で即位し、615年から683年までパレンケを治めた大王。','cla','south','city','text','inscr,tomb'],
-['copan738','コパン王の敗死','738年、コパンの王が捕らえられ、キリグアの王に斬首された。','cla','high','city','text','stair,war',1],
-['mayapan','マヤパン','チチェン・イッツァとともに、後古典期の北部で栄えた都市。','pos','north','city','site','chichen,northward'],
+['copan738','コパン王の敗死','738年、コパンの王が捕らえられ、キリグアの王に斬首された。','cla','high','city','text','stair,war','met'],
+['mayapan','マヤパン','チチェン・イッツァとともに、後古典期の北部で栄えた都市。15世紀半ばに内乱で崩れた。','pos','north','city','site','chichen,northward'],
 ['glyph','マヤ文字','意味を表す文字と音を表す文字を組み合わせる。仕組みは漢字かな交じり文に似ている。','cla','wide','text','text','knoro,codex,stair'],
 ['stair','象形文字の階段','コパンに残る約2200文字の石段。','cla','high','text','site','glyph,copan738'],
 ['codex','絵文書','折りたたみ式の本。焼却をまぬがれて現存するのは4点だけ。','pos','wide','text','text','burn,codex18,venus'],
@@ -173,7 +175,7 @@ const F=[
 ['cather','キャザウッドの絵','1843年、発掘前のエル・カスティーヨを描き、遺跡の姿を伝えた。','mod','north','now','rec','castillo'],
 ['knoro','クノロゾフの解読','1952年、ソ連の言語学者が音を表す文字の存在を証明した。','mod','wide','now','text','glyph,landa'],
 ['tomb','パカル王墓の発見','1952年、碑文の神殿の地下で墓室と石棺が見つかった。','mod','south','now','site','inscr,pakal'],
-['codex18','最古の絵文書を確認','2018年、真贋が争われた4冊目が真作と発表された。1021〜1154年の作で、金星の暦を記す。','mod','wide','now','sci','codex,venus',1],
+['codex18','最古の絵文書を確認','2018年、真贋が争われた4冊目が真作と発表された。1021〜1154年の作で、金星の暦を記す。','mod','wide','now','sci','codex,venus','cbc'],
 ['y2012','2012年終末説','長期暦が一巡しただけで、世界の終わりを予言した文献はない。現代の著者や映画が結びつけた。','mod','wide','now','rec','long'],
 ['wonder','世界新七不思議','2007年、チチェン・イッツァが選ばれた。','mod','north','now','rec','chichen'],
 ['people','今を生きるマヤの人々','グアテマラ、メキシコ南部、ベリーズなどに700万人以上とされる。マヤの言葉や食文化が受け継がれている。','mod','wide','now','life','milpa']
@@ -182,32 +184,37 @@ const by=Object.fromEntries(F.map(f=>[f.id,f]));F.forEach(f=>f.rel.forEach(r=>{i
 const dot=e=>`<span class="dot" style="background:var(--${e})"></span>`,sup=s=>s?'<span class="sup">補足</span>':'';
 const chip=f=>`<button class="chip" data-f="${f.id}">${dot(f.era)}${f.t}${sup(f.s)}</button>`;
 
+// 出典
+const S={penn:['ペン博物館','https://www.penn.museum/sites/expedition/?p=13991'],met:['メトロポリタン美術館','https://www.metmuseum.org/toah/ht/06/caa'],wiki:['Wikipedia（英語）','https://en.wikipedia.org/wiki/History_of_the_Maya_civilization'],front:['Chase ほか 2025年','https://www.frontiersin.org/articles/10.3389/fhumd.2025.1577960/full'],cbc:['CBC','https://www.cbc.ca/news/technology/mexico-maya-modex-1.4806032'],ualb:['オールバニ大学','https://www.albany.edu/news-center/news/2022-study-collapse-ancient-mayan-capital-linked-drought'],
+nen:['年号対照略年表','https://www.ne.jp/asahi/koiwa/hakkei/taisyouhyou.htm'],jw:['Wikipedia','https://ja.wikipedia.org/wiki/日本史の出来事一覧'],wb:['ウィキブックス','https://ja.wikibooks.org/wiki/小学校社会/6学年/歴史編/年表'],nabun:['奈良文化財研究所','https://sitereports.nabunken.go.jp/en/article/121671/pdf_page'],hug:['HugKum','https://hugkum.sho.jp/418587'],arch:['国立公文書館','https://www.archives.go.jp/exhibition/digital/high-growth/independence.html'],tobu:['東武鉄道','https://www.tobu.co.jp/corporation/dev/narihirabashi']};
+const src=k=>k?` <a class="src" href="${encodeURI(S[k][1])}">出典：${S[k][0]}</a>`:'';
+
 // 時系列
 const T=[['前2000年ごろ','農耕の集落ができる','前古典期の始まり。やがて都市国家の芽が育つ。','pre','縄文時代','中期にあたると記事は紹介'],
-['前400〜後200年ごろ','エル・ミラドールが栄える','グアテマラ北部に、マヤ最大級の神殿をもつ巨大都市が現れる。','pre','弥生時代','稲作と金属器の広まり',1],
+['前500〜後250年ごろ','エル・ミラドールが栄える','グアテマラ北部に、マヤ最大級の神殿をもつ巨大都市が現れる。','pre','弥生時代','','penn'],
 ['250年ごろ','古典期が始まる','碑文・暦・天文学が発達し、都市国家が並び立つ。','cla','邪馬台国のころ','卑弥呼の時代'],
-['378年','テオティワカンがティカルに介入','メキシコ中央部の大都市が、ティカルに新しい王朝を立てる。','cla','古墳時代','ヤマト王権が広がる',1],
-['562年','ティカルが敗れる','カラクムルの「蛇の王国」が率いる同盟に敗れ、100年以上低迷する。','cla','古墳時代の終わり','仏教が伝わったころ',1],
-['615年','パカル王が即位','12歳でパレンケの王となり、68年間治める。','cla','飛鳥時代','聖徳太子の晩年'],
-['695年','ティカルの逆転勝利','ハサウ・チャン・カウィール王がカラクムルを破る。','cla','飛鳥時代','藤原京に遷都した翌年',1],
-['738年','コパンの王が斬首される','配下だったキリグアに敗れ、南東部の勢力図が変わる。','cla','奈良時代','天平文化、聖武天皇の治世',1],
-['800〜900年ごろ','古典期の崩壊','南部・中部の大都市が次々に放棄される。','cla','平安時代の初め','最澄・空海から遣唐使の停止まで'],
+['378年','テオティワカンがティカルに介入','メキシコ中央部の大都市がティカルの王を退け、翌年に新しい王を立てる。','cla','古墳時代','大和朝廷による統一が進むころ','wiki','nen'],
+['562年','ティカルが敗れる','カラクムルの「蛇の王国」が率いる同盟に敗れ、100年以上低迷する。','cla','仏教伝来のあと','公伝は538年、一説に552年','penn','jw'],
+['615年','パカル王が即位','12歳でパレンケの王となり、68年間治める。','cla','飛鳥時代','聖徳太子が摂政（593〜622年）',0,'jw'],
+['695年','ティカルの逆転勝利','ハサウ・チャン・カウィール王がカラクムルを破る。','cla','飛鳥時代','694年に藤原京へ遷都','penn','jw'],
+['738年','コパンの王が斬首される','配下だったキリグアに敗れ、南東部の勢力図が変わる。','cla','奈良時代','741年に国分寺建立の詔','met','jw'],
+['800〜900年ごろ','古典期の崩壊','南部・中部の大都市が次々に放棄される。','cla','平安時代の初め','804年に最澄・空海が唐へ、894年に遣唐使を廃止',0,'wb'],
 ['900〜1200年ごろ','チチェン・イッツァの最盛期','文明の中心が北のユカタン半島に移る。','pos','平安〜鎌倉時代','摂関政治、1185年に鎌倉幕府が成立'],
-['1441年ごろ','マヤパンが崩れる','反乱で支配者が倒され、北部は小さな勢力に分かれる。','pos','室町時代','将軍足利義教が暗殺された年',1],
-['1517年','スペイン人が上陸','ユカタン半島で最初の武力衝突が起きる。','con','戦国時代','織田信長が生まれる17年前'],
-['1562年','絵文書が焼かれる','修道士ランダがマニで「悪魔の書」として焼却する。','con','戦国時代','桶狭間の戦いの2年後'],
+['1441〜1461年ごろ','マヤパンが崩れる','長い干ばつのなかで対立が激しくなり、シウ家が支配者のココム家を虐殺。都市は放棄される。','pos','室町時代','1441年に将軍足利義教が暗殺される（嘉吉の乱）','ualb','nabun'],
+['1517年','スペイン人が上陸','ユカタン半島で最初の武力衝突が起きる。','con','戦国時代','応仁の乱（1467年）の50年後',0,'nen'],
+['1562年','絵文書が焼かれる','修道士ランダがマニで「悪魔の書」として焼却する。','con','戦国時代','1560年に桶狭間の戦い',0,'nen'],
 ['1697年','ノジペテンが降伏','最後の都市国家が失われ、征服が完了する。','con','江戸時代','徳川綱吉の治世'],
-['1843年','遺跡の姿が描かれる','キャザウッドの絵が、発掘前のエル・カスティーヨを伝える。','mod','江戸時代','天保の改革が終わる'],
-['1952年','文字と王墓、二つの突破口','クノロゾフが音節文字を証明し、パカル王の墓も見つかる。','mod','昭和27年','日本が主権を回復'],
-['2012年12月','長期暦が一巡する','約5125年の区切り。終末の予言ではなかった。','mod','平成24年','東京スカイツリーが開業'],
-['2018年','4冊目の絵文書が真作と発表','現存するマヤの本で最古、1021〜1154年の作とされる。','mod','平成30年','',1]];
+['1843年','遺跡の姿が描かれる','キャザウッドの絵が、発掘前のエル・カスティーヨを伝える。','mod','江戸時代','天保の改革（1841〜1843年）の最後の年',0,'hug'],
+['1952年','文字と王墓、二つの突破口','クノロゾフが音節文字を証明し、パカル王の墓も見つかる。','mod','昭和27年','平和条約が発効し、主権を回復',0,'arch'],
+['2012年12月','長期暦が一巡する','約5125年の区切り。終末の予言ではなかった。','mod','平成24年','5月に東京スカイツリーが開業',0,'tobu'],
+['2018年','4冊目の絵文書が真作と発表','現存するマヤの本で最古、1021〜1154年の作とされる。','mod','平成30年','','cbc']];
 const ribs=[['pre',2250],['cla',650],['pos',617],['con',180],['mod',329]],tot=4026;
 $('rib').innerHTML=ribs.map(r=>`<i style="flex:${r[1]};background:var(--${r[0]})"></i>`).join('');
 $('ax').innerHTML=[[-2000,'前2000'],[-1000,'前1000'],[250,'250'],[900,'900'],[1517,'1517']].map(a=>`<span style="left:${(a[0]+2000)/tot*100}%">${a[1]}</span>`).join('');
 let era='';
 const eras=()=>{$('era').innerHTML=`<button class="chip" data-e="" aria-pressed="${!era}">すべて</button>`+ribs.map(r=>`<button class="chip" data-e="${r[0]}" aria-pressed="${era===r[0]}">${dot(r[0])}<b>${E[r[0]][0]}</b> ${E[r[0]][1]}</button>`).join('');
 [...$('rib').children].forEach((x,i)=>x.style.opacity=!era||ribs[i][0]===era?1:.25);
-$('ev').innerHTML=T.filter(t=>!era||t[3]===era).map(t=>`<li><div class="y">${dot(t[3])}<span>${t[0]}</span></div><div><h3>${t[1]}${sup(t[6])}</h3><p>${t[2]}</p></div><div class="jp">日本は <b>${t[4]}</b>${t[5]?'<br>'+t[5]:''}</div></li>`).join('')};
+$('ev').innerHTML=T.filter(t=>!era||t[3]===era).map(t=>`<li><div class="y">${dot(t[3])}<span>${t[0]}</span></div><div><h3>${t[1]}${sup(t[6])}</h3><p>${t[2]}${src(t[6])}</p></div><div class="jp">日本は <b>${t[4]}</b>${t[5]?'<br>'+t[5]:''}${src(t[7])}</div></li>`).join('')};
 $('era').onclick=e=>{const b=e.target.closest('[data-e]');if(b){era=b.dataset.e;eras();$('era').querySelector(`[data-e="${era}"]`).focus({preventScroll:true})}};eras();
 
 // サンキー図
@@ -239,10 +246,10 @@ let lw=0;const ro=new ResizeObserver(()=>{const w=$('sk').clientWidth;if(w!==lw)
 const maya=n=>`<div class="mn" role="img" aria-label="${n}件">${n%5?'<div>'+'<b></b>'.repeat(n%5)+'</div>':''}${'<u></u>'.repeat(n/5|0)}</div>`;
 $('key').innerHTML=Object.keys(E).map(k=>`<span>${dot(k)}${E[k][0]}</span>`).join('');
 $('cats').innerHTML=Object.keys(C).map(k=>{const q=F.filter(f=>f.cat===k);return `<section class="cat"><header><h3>${C[k][0]}</h3><span>${q.length}</span>${maya(q.length)}</header><p>${C[k][1]}</p><div class="chips">${q.map(chip).join('')}</div></section>`}).join('');
-$('dl').innerHTML=F.map(f=>`<div><dt>${f.t}${sup(f.s)}</dt><dd>${f.d}</dd></div>`).join('');
+$('dl').innerHTML=F.map(f=>`<div><dt>${f.t}${sup(f.s)}</dt><dd>${f.d}${src(f.s)}</dd></div>`).join('');
 let from=null;
 const close=()=>{$('sheet').hidden=true;$('cats').classList.remove('sel');document.body.style.paddingBottom='';if(from&&from.isConnected)from.focus({preventScroll:true})};
-const open=id=>{const f=by[id],s=$('sheet');s.innerHTML=`<div class="in"><button class="x" aria-label="閉じる">×</button><h3>${f.t}${sup(f.s)}</h3><div class="note">${C[f.cat][0]}・${E[f.era][0]}・${R[f.reg]}</div><p>${f.d}</p><b>つながる項目</b><div class="chips">${f.rel.filter(r=>by[r]).map(r=>chip(by[r])).join('')}</div></div>`;s.hidden=false;s.scrollTop=0;document.body.style.paddingBottom=s.offsetHeight+'px';
+const open=id=>{const f=by[id],s=$('sheet');s.innerHTML=`<div class="in"><button class="x" aria-label="閉じる">×</button><h3>${f.t}${sup(f.s)}</h3><div class="note">${C[f.cat][0]}・${E[f.era][0]}・${R[f.reg]}</div><p>${f.d}${src(f.s)}</p><b>つながる項目</b><div class="chips">${f.rel.filter(r=>by[r]).map(r=>chip(by[r])).join('')}</div></div>`;s.hidden=false;s.scrollTop=0;document.body.style.paddingBottom=s.offsetHeight+'px';
  $('cats').classList.add('sel');$('cats').querySelectorAll('.chip').forEach(b=>{const on=b.dataset.f===id;b.classList.toggle('on',on||f.rel.includes(b.dataset.f));b.setAttribute('aria-pressed',on)})};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){if(!b.closest('#sheet'))from=b;open(b.dataset.f)}else if(e.target.closest('.x'))close()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
